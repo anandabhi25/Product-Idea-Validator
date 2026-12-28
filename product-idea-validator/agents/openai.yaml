@@ -1,0 +1,14 @@
+interface:
+  display_name: Product Idea Validator
+  short_description: Validate product ideas from discovery through launch
+  default_prompt: Use $product-idea-validator to stress-test this idea from discovery
+    through launch.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
